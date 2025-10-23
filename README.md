@@ -15,9 +15,8 @@ Fecha: **27/04/2025** - ENTREGA: **III** GRUPO: **80**
 
 Alumnos:
 
-**Hector  Álvarez Marcos** 100495794**
-
-` `**Angela Elena Serrano Casas** 100475053
+**H.A.M.** 
+` `**Angela Elena Serrano Casas**
 
 - [Introducción](#Introducción)
 - [Diseño e implementación](#diseño-e-implementación)
